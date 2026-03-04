@@ -1,1 +1,1 @@
-Click on Pages and scroll down to find the program, session content, readings.
+Scroll down to find the program, session content, readings.
